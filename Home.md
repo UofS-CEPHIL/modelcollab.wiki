@@ -13,3 +13,5 @@ Broad overview:
 * User requests for compute tasks (e.g. translate a model into Julia code, interpret a model as an ODE) are performed by the server.
   * The UI provides a model ID and possibly an experiment ID, and data is then retrieved from the DB.
   * Results are downloaded to the user's local machine as .png or as text.
+
+Further information is available in the other pages of this wiki.
