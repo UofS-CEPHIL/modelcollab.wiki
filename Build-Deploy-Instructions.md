@@ -1,3 +1,47 @@
 ## Build
 
+### Web UI
+* Edit the files in `webui/src/main/ts/config/`
+  * `firebaseConfig.ts`: Paste the config from your Firebase dashboard 
+  * `applicationConfig.ts`: Enter the server address
+* Change directory to `webui/`
+* `npm start` to serve the UI on localhost:8000
+* `npm run build` to compile an optimized version of the UI for deployment
+* `npm test` to run the Jest unit tests
+
+### Server
+* Edit the files in `webui/src/main/ts/config/`
+  * `firebaseConfig.ts`: Paste the config from your Firebase dashboard 
+  * `applicationConfig.ts`: Decide whether to serve over http or https
+* Change directory to `server/`
+* `npm run build` to compile the server
+* `npm run start` to start the server
+* `npm test` to run the Jest unit tests
+
+### Database
+* Change directory to `server/`
+* Run `npm run build`
+* No code to run, and no unit tests
+* Must be built before running webui or server
+
+
+
 ## Deploy
+
+### Web UI
+* Ensure that the application is configured not to use emulators
+* Ensure that the Firebase project is configured correctly on your local machine
+* Compile a production version of the UI 
+* Run `firebase deploy`
+
+### Server
+* `ssh` to the production server
+* `git pull` the latest version of the server
+* Ensure that the TLS certificates are up-to-date
+* Ensure that the application is configured to serve HTTPS only and not to use emulators
+* Build the server code
+* In a tmux window, from the `server/` directory, run `sudo node build/Main.js`
+
+### Database
+* Create the Firebase project and find its config information to paste into files
+* Otherwise, no other steps to deploy
