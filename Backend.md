@@ -1,1 +1,3 @@
 ## Backend
+
+The backend server is responsible for performing any compute tasks including translating models into Julia code. The main class implementing the server logic is in Server.ts. The logic implementing translation from FirebaseDataComponents into JuliaComponentData happens in JuliaComponentDataBuilder. These JuliaComponentData objects are then sent into a JuliaGenerator to be translated into a string representing the Julia code for that model. If the request was for interpretation of the model, then that Julia code is sent to a ComputeModelTask which performs the task. 
