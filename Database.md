@@ -27,7 +27,8 @@ The FirebaseSchema contains methods to create paths to the different portions of
                 data: { depends on type }
             },
             ...
-        }
+        },
+        ...
     },
     "model-ids": [ "Model ID", ... ]
 }
