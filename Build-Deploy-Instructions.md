@@ -2,8 +2,11 @@
 
 ### Web UI
 * Edit the files in `webui/src/main/ts/config/`
-  * `firebaseConfig.ts`: Paste the config from your Firebase dashboard 
-  * `applicationConfig.ts`: Enter the server address
+  * `firebaseConfig.ts` 
+    * Paste the config from your Firebase dashboard
+    * Decide whether to use local emulator or cloud database
+  * `applicationConfig.ts` 
+    * Enter the server address, either localhost or the Google Compute Engine instance.
 * Change directory to `webui/`
 * `npm start` to serve the UI on localhost:8000
 * `npm run build` to compile an optimized version of the UI for deployment
@@ -11,8 +14,11 @@
 
 ### Server
 * Edit the files in `webui/src/main/ts/config/`
-  * `firebaseConfig.ts`: Paste the config from your Firebase dashboard 
-  * `applicationConfig.ts`: Decide whether to serve over http or https
+  * `firebaseConfig.ts` 
+    * Paste the config from your Firebase dashboard 
+    * Decide whether to use local emulator or cloud database
+  * `applicationConfig.ts`
+    * Decide whether to serve over http or https
 * Change directory to `server/`
 * `npm run build` to compile the server
 * `npm run start` to start the server
@@ -44,4 +50,7 @@
 
 ### Database
 * Create the Firebase project and find its config information to paste into files
-* Otherwise, no other steps to deploy
+* If using cloud database, no more steps required.
+* If using local emulator
+  * `cd database/`
+  * `firebase emulators:start`
