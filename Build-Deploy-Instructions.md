@@ -15,6 +15,7 @@
   * `applicationConfig.ts` 
     * Enter the server address, either localhost or the Google Compute Engine instance.
 * Change directory to `webui/`
+* `npm install` to install all required npm packages
 * `npm start` to serve the UI on localhost:8000
 * `npm run build` to compile an optimized version of the UI for deployment
 * `npm test` to run the Jest unit tests
@@ -27,6 +28,7 @@
   * `applicationConfig.ts`
     * Decide whether to serve over http or https
 * Change directory to `server/`
+* `npm install` to install all required npm packages
 * `npm run build` to compile the server
 * `npm run start` to start the server
 * `npm test` to run the Jest unit tests
