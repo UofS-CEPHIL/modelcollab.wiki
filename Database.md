@@ -1,10 +1,15 @@
 ## Database
 
+### Import
+The `database` module is installed onto both the `server` and `webui` projects as a local dependency, i.e. it can be treated like any other imported npm module. One importance difference is that when importing from the database module, you must import from the `build/` directory. For example, to import the `ComponentType` enum, the correct import statement is `import ComponentType from "database/build/ComponentType";`. Most text editors should select this path by default as long as `database` has been correctly built beforehand.
+
+### About
+
 Firebase stores its data as a huge JSON object and particular branches of that object are accessed by a path. For example the components for a particular session are stored at /components/<SessionId>.
 
-The `database/` directory of the repository contains only 2 code files: FirebaseSchema.ts and FirebaseComponentModel.ts. It also contains a file called export.ts from which users of the database package are meant to import. This is a kind of strange system that we hope to improve in the near future. Essentially, the 2 code files decide what is available by exporting it in export.ts. Build the code with `npm run build` then import from `database/build/export`. 
+Each Canvas component (e.g. stocks, variables, flows) including invisible ones (e.g. scenarios) have a ComponentData class which represents the data object that is stored in Firebase under the `data` field. These are usually interacted with via their FirebaseComponent wrapper class which contains various utilities. Every component has these two classes to represent it. 
 
-The FirebaseSchema contains methods to create paths to the different portions of the database, so for example to get the path to a session's components, call `makeAllComponentsForSessionPath(sessionId)`. FirebaseComponentModel describes the schema for individual component objects like a Stock, Flow, sub-model, etc. as they are stored in the database. 
+The FirebaseSchema class contains methods to create paths to the different portions of the database, so for example to get the path to a session's components, call `makeAllComponentsForSessionPath(sessionId)`. FirebaseComponentModel describes the schema for individual component objects like a Stock, Flow, sub-model, etc. as they are stored in the database. 
 
 ## Schema
 ```
