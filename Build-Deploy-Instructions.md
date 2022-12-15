@@ -51,5 +51,5 @@
 * Create the Firebase project and find its config information to paste into files
 * If using cloud database, no more steps required.
 * If using local emulator
-  * `cd database/`
-  * `firebase emulators:start`
+  * Follow the instructions [here](https://firebase.google.com/docs/emulator-suite/install_and_configure) to configure the emulators
+  * `cd database/ && firebase emulators:start`
