@@ -1,5 +1,12 @@
 ## Build
 
+### Database
+* Change directory to `server/`
+* Run `npm run build`
+* No code to run, and no unit tests
+* **Must be built before webui or server**
+  * https://github.com/UofS-CEPHIL/modelcollab/issues/12
+
 ### Web UI
 * Edit the files in `webui/src/main/ts/config/`
   * `firebaseConfig.ts` 
@@ -23,14 +30,6 @@
 * `npm run build` to compile the server
 * `npm run start` to start the server
 * `npm test` to run the Jest unit tests
-
-### Database
-* Change directory to `server/`
-* Run `npm run build`
-* No code to run, and no unit tests
-* Must be built before running webui or server
-
-
 
 ## Deploy
 
