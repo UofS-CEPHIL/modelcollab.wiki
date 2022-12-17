@@ -2,7 +2,7 @@ The UI and backend server communicate with a simple HTTP API. This document desc
 
 ## REST
 
-We avoid the term "REST API" above because this API is not cacheable and arguably not stateless either. 
+We avoid the term "REST API" above because this API is neither cacheable nor stateless. 
 
 Future work for Modelcollab will at some point include a dashboard for running models and model results. When this is implemented, this API will be modified so that `getModelResults` is no longer required. Instead, `/computeModel` will `POST` to the server, which will start computing and notify the UI through some other mechanism that it is in the process of doing so. 
 
