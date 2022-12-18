@@ -1,11 +1,7 @@
 ## Build
 
 ### Database
-* Change directory to `server/`
-* Run `npm run build`
-* No code to run, and no unit tests
-* **Must be built before webui or server**
-  * https://github.com/UofS-CEPHIL/modelcollab/issues/12
+* No build required, however must ensure that `npm run prepack` has been called in projects that use database (i.e. webui and server).
 
 ### Web UI
 * Edit the files in `webui/src/main/ts/config/`
@@ -16,6 +12,7 @@
     * Enter the server address, either localhost or the Google Compute Engine instance.
 * Change directory to `webui/`
 * `npm install` to install all required npm packages
+* `num run prepack` to configure your typescript environment to recognise other projects in the monorepo
 * `npm start` to serve the UI on localhost:8000
 * `npm run build` to compile an optimized version of the UI for deployment
 * `npm test` to run the Jest unit tests
@@ -29,6 +26,7 @@
     * Decide whether to serve over http or https
 * Change directory to `server/`
 * `npm install` to install all required npm packages
+* `num run prepack` to configure your typescript environment to recognise other projects in the monorepo
 * `npm run build` to compile the server
 * `npm run start` to start the server
 * `npm test` to run the Jest unit tests
