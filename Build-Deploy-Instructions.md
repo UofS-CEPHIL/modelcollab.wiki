@@ -1,7 +1,9 @@
 ## Build
 
 ### Database
-* No build required, however must ensure that `npm run prepack` has been called in projects that use database (i.e. webui and server).
+* Change directory to `database/`
+* `npm run build` to build the code.
+* **This must be done before running the Web UI**
 
 ### Web UI
 * Edit the files in `webui/src/main/ts/config/`
@@ -12,7 +14,6 @@
     * Enter the server address, either localhost or the Google Compute Engine instance.
 * Change directory to `webui/`
 * `npm install` to install all required npm packages
-* `num run prepack` to configure your typescript environment to recognise other projects in the monorepo
 * `npm start` to serve the UI on localhost:8000
 * `npm run build` to compile an optimized version of the UI for deployment
 * `npm test` to run the Jest unit tests
