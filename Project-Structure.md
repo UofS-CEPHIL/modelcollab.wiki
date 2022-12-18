@@ -16,3 +16,4 @@ The tsconfig files were based heavily on the ones found in this project: https:/
 2. Create directories src/main/ts and src/test/ts for main and test source code.
 3. Create a tsconfig file matching the one from `server`. 
 4. Add any modules from which you will be importing code to the "modules" and "paths" fields.
+5. If you added any modules in 4, ensure to copy the `prepack` task from another package.json to be run before using the imported code.
